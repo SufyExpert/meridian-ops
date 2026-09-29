@@ -1,0 +1,2 @@
+# Runtime + development install:  pip install -r requirements.txt
+-e .[dev]
