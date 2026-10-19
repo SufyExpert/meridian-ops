@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meridian-ops": {
+      "command": "/ABSOLUTE/PATH/TO/meridian-ops/.venv/bin/python",
+      "args": ["-m", "meridian.cli", "--transport", "stdio"]
+    }
+  }
+}

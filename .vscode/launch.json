@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Seed database (reset)",
+      "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/scripts/seed.py", "args": ["--reset"],
+      "cwd": "${workspaceFolder}", "envFile": "${workspaceFolder}/.env", "console": "integratedTerminal"
+    },
+    {
+      "name": "Meridian: stdio",
+      "type": "debugpy", "request": "launch",
+      "module": "meridian.cli", "args": ["--transport", "stdio"],
+      "cwd": "${workspaceFolder}", "envFile": "${workspaceFolder}/.env",
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }, "console": "integratedTerminal"
+    },
+    {
+      "name": "Meridian: remote (HTTP)",
+      "type": "debugpy", "request": "launch",
+      "module": "meridian.cli", "args": ["--transport", "remote"],
+      "cwd": "${workspaceFolder}", "envFile": "${workspaceFolder}/.env",
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" }, "console": "integratedTerminal"
+    },
+    {
+      "name": "Pytest",
+      "type": "debugpy", "request": "launch",
+      "module": "pytest", "args": ["-v"], "cwd": "${workspaceFolder}"
+    }
+  ]
+}
